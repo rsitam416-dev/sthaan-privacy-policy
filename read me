@@ -1,0 +1,209 @@
+Sthaan - Rental Property App
+Last Updated: December 2024
+Effective Date: December 2024
+
+1. INTRODUCTION
+Welcome to Sthaan ("we," "our," or "us"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application for rental property services in Nepal.
+
+By using our app, you agree to the collection and use of information in accordance with this policy.
+
+2. INFORMATION WE COLLECT
+2.1 Personal Information
+Profile Data: Full name, phone number, gender, date of birth
+Identity Verification: Government-issued documents (Citizenship, Passport, PAN Card, Driving License, Voter ID)
+Profile Images: Photos for profile verification
+User Type: Property owner or renter classification
+2.2 Location Information
+GPS coordinates and current location
+Address information for property listings
+Location-based property search data
+2.3 Property Information (For Property Owners)
+Property details, images, and descriptions
+Rental pricing and availability
+Property amenities and features
+Contact information for inquiries
+2.4 Technical Information
+Device information and operating system
+App usage analytics and performance data
+Network connection information
+Crash reports and error logs
+2.5 Communication Data
+Messages between users
+Booking inquiries and responses
+Customer support communications
+3. HOW WE USE YOUR INFORMATION
+3.1 Primary Uses
+Account creation and user verification
+Property listing and rental services
+Matching renters with suitable properties
+Communication between users
+Payment processing and transaction management
+Premium feature access (eSewa payments)
+3.2 Secondary Uses
+App improvement and feature development
+Customer support and issue resolution
+Security monitoring and fraud prevention
+Legal compliance and dispute resolution
+Analytics and usage statistics
+4. INFORMATION SHARING AND DISCLOSURE
+4.1 With Other Users
+Property owners can see renter profile information upon booking
+Renters can see property owner contact details for confirmed bookings
+Public property listings display owner-provided information
+Bookmark and search history is private to each user
+4.2 Service Providers
+Firebase (Google): Data storage, authentication, and analytics
+eSewa: Payment processing for premium features
+Google Maps: Location and mapping services
+Cloud storage providers: Image and document storage
+4.3 Legal Requirements
+We may disclose information when required by:
+
+Law enforcement or court orders
+Government regulations
+Protection of our rights and safety
+Prevention of fraud or illegal activities
+4.4 Business Transfers
+In case of merger, acquisition, or sale of assets, user information may be transferred to the new entity.
+
+5. DATA STORAGE AND SECURITY
+5.1 Storage Methods
+Cloud Storage: Firebase Firestore and Firebase Storage
+Local Storage: Device storage for offline functionality
+Encrypted Storage: Sensitive data is encrypted at rest and in transit
+5.2 Security Measures
+Industry-standard encryption protocols (SSL/TLS)
+Regular security audits and updates
+Access controls and authentication
+Secure data transmission (HTTPS)
+Multi-factor authentication for sensitive operations
+5.3 Data Backup
+Regular automated backups
+Disaster recovery procedures
+Geographic data distribution for reliability
+6. YOUR RIGHTS AND CHOICES
+6.1 Access and Control
+View and update your profile information
+Delete your account and associated data
+Control location sharing preferences
+Manage notification settings
+Export your data
+6.2 Data Portability
+You can request a copy of your personal data in a machine-readable format within 30 days.
+
+6.3 Opt-Out Rights
+Marketing communications
+Non-essential notifications
+Analytics data collection
+Location tracking (may limit app functionality)
+7. PERMISSIONS
+7.1 Required Permissions
+Camera: Profile photos and document uploads
+Location: Property search and listing location services
+Storage: Image and document storage on device
+Network: App functionality and data synchronization
+7.2 Optional Permissions
+Notifications: Booking alerts and app updates
+Phone: Direct contact with property owners
+Microphone: Voice messages (if implemented)
+7.3 Permission Management
+Users can revoke permissions at any time through device settings, though this may limit app functionality.
+
+8. DATA RETENTION
+8.1 Retention Periods
+Active Accounts: Data retained while account is active
+Deleted Accounts: Personal data deleted within 30 days of account deletion
+Legal Requirements: Some data may be retained longer for legal compliance (up to 7 years)
+Backup Data: Removed from backups within 90 days
+8.2 Automatic Deletion
+Temporary files deleted after 30 days
+Cached location data cleared after 90 days
+Inactive accounts may be deleted after 3 years of inactivity
+9. CHILDREN'S PRIVACY
+Our service is not intended for users under 18 years of age. We:
+
+Do not knowingly collect personal information from children under 18
+Include age verification during registration
+Will delete any underage accounts discovered
+Encourage parents to monitor their children's internet usage
+10. INTERNATIONAL DATA TRANSFERS
+Your data may be stored and processed in servers located outside Nepal, including:
+
+Google's global infrastructure (Firebase)
+Cloud storage providers in various countries
+We ensure appropriate safeguards are in place for international transfers
+Data processing agreements comply with international standards
+11. COOKIES AND TRACKING
+11.1 Types of Data Collected
+Session tokens for authentication
+User preferences and settings
+Analytics data for app improvement
+Error logging and crash reports
+11.2 Third-Party Tracking
+Google Analytics (Firebase)
+Crash reporting services
+Performance monitoring tools
+12. UPDATES TO PRIVACY POLICY
+12.1 Notification of Changes
+Users will be notified of significant changes through the app
+Email notifications for major policy updates
+Continued use constitutes acceptance of updated policy
+12.2 Review Schedule
+Annual review of privacy practices
+Updates as needed for legal compliance
+Version history maintained for transparency
+13. NEPAL PRIVACY LAWS COMPLIANCE
+We comply with applicable Nepal privacy and data protection laws, including:
+
+Information Technology Act, 2063 (2006)
+Electronic Transaction Act, 2063 (2006)
+Privacy Act, 2075 (2018)
+Nepal Telecommunications Authority regulations
+14. PREMIUM FEATURES AND PAYMENTS
+14.1 eSewa Integration
+Payment data processed through eSewa
+We do not store payment card information
+Transaction records maintained for accounting purposes
+14.2 Premium Access
+₹100 for 1 day access
+₹500 for 15 days access
+₹1000 for 30 days access
+Access periods tracked and enforced
+15. CONTACT US
+If you have questions about this Privacy Policy or our data practices, contact us:
+
+General Inquiries:
+Email: support@sthaan.com.np
+Phone: +977-XXXX-XXXXXX
+
+Privacy Concerns:
+Email: privacy@sthaan.com.np
+
+Data Protection Officer:
+Email: dpo@sthaan.com.np
+
+Legal Matters:
+Email: legal@sthaan.com.np
+
+Mailing Address:
+Sthaan Rental Services
+[Your Company Address]
+Kathmandu, Nepal
+
+Business Hours:
+Sunday - Friday: 9:00 AM - 6:00 PM (Nepal Time)
+Response time: Within 48 hours for privacy inquiries
+
+16. ADDITIONAL INFORMATION
+16.1 Language
+This Privacy Policy is available in English and Nepali. In case of discrepancies, the English version shall prevail.
+
+16.2 Jurisdiction
+This policy is governed by the laws of Nepal. Any disputes shall be resolved in the courts of Kathmandu, Nepal.
+
+16.3 Severability
+If any provision of this policy is found unenforceable, the remaining provisions shall remain in full effect.
+
+IMPORTANT NOTE: This privacy policy is designed to be transparent about our data practices while ensuring compliance with applicable laws. Please read it carefully and contact us with any questions or concerns.
+
+By using the Sthaan app, you acknowledge that you have read, understood, and agree to be bound by this Privacy Policy.
